@@ -1,0 +1,100 @@
+<mxfile host="65bd71144e">
+    <diagram id="hld" name="hld-marketplace">
+        <mxGraphModel dx="1403" dy="767" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1150" pageHeight="700" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="title" parent="1" style="text;html=1;align=center;verticalAlign=middle;fontSize=20;fontStyle=1;" value="Swap &amp;amp; Sell Marketplace - High Level Design Diagram" vertex="1">
+                    <mxGeometry height="40" width="550" x="300" y="20" as="geometry"/>
+                </mxCell>
+                <mxCell id="user" parent="1" style="shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;" value="User&lt;br&gt;(Buyer / Seller)" vertex="1">
+                    <mxGeometry height="80" width="40" x="40" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="fe_box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;verticalAlign=top;align=left;spacingLeft=8;fillColor=none;" value="Docker Container 1" vertex="1">
+                    <mxGeometry height="210" width="260" x="140" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ic_docker1" parent="1" style="shape=image;html=1;aspect=fixed;image=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg;" value="" vertex="1">
+                    <mxGeometry height="38" width="38" x="355" y="105" as="geometry"/>
+                </mxCell>
+                <mxCell id="fe" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;verticalAlign=bottom;spacingBottom=10;" value="&lt;b&gt;Frontend&lt;/b&gt;&lt;br&gt;React + Vite (SPA)&lt;br&gt;React Router, Axios" vertex="1">
+                    <mxGeometry height="130" width="200" x="170" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="ic_react" parent="1" style="shape=image;html=1;aspect=fixed;image=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg;" value="" vertex="1">
+                    <mxGeometry height="40" width="40" x="225" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="ic_vite" parent="1" style="shape=image;html=1;aspect=fixed;image=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg;" value="" vertex="1">
+                    <mxGeometry height="40" width="40" x="275" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="be_box" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;verticalAlign=top;align=left;spacingLeft=8;fillColor=none;" value="Docker Container 2" vertex="1">
+                    <mxGeometry height="210" width="450" x="660" y="100" as="geometry"/>
+                </mxCell>
+                <mxCell id="ic_docker2" parent="1" style="shape=image;html=1;aspect=fixed;image=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg;" value="" vertex="1">
+                    <mxGeometry height="38" width="38" x="1065" y="105" as="geometry"/>
+                </mxCell>
+                <mxCell id="be" parent="1" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;verticalAlign=bottom;spacingBottom=10;" value="&lt;b&gt;Backend API&lt;/b&gt;&lt;br&gt;Python Flask&lt;br&gt;(returns JSON)" vertex="1">
+                    <mxGeometry height="130" width="200" x="690" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="ic_python" parent="1" style="shape=image;html=1;aspect=fixed;image=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg;" value="" vertex="1">
+                    <mxGeometry height="40" width="40" x="745" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="ic_flask" parent="1" style="shape=image;html=1;aspect=fixed;image=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flask/flask-original.svg;" value="" vertex="1">
+                    <mxGeometry height="40" width="40" x="795" y="160" as="geometry"/>
+                </mxCell>
+                <mxCell id="db" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=12;fillColor=#e1d5e7;strokeColor=#9673a6;verticalAlign=bottom;spacingBottom=8;" value="&lt;b&gt;SQLite&lt;/b&gt;&lt;br&gt;Database" vertex="1">
+                    <mxGeometry height="130" width="120" x="960" y="150" as="geometry"/>
+                </mxCell>
+                <mxCell id="ic_sqlite" parent="1" style="shape=image;html=1;aspect=fixed;image=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg;" value="" vertex="1">
+                    <mxGeometry height="40" width="40" x="1000" y="180" as="geometry"/>
+                </mxCell>
+                <mxCell id="api" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;verticalAlign=top;fontSize=11;" value="&lt;b&gt;API Calls&lt;/b&gt;&lt;br&gt;&lt;div style=&quot;text-align:left&quot;&gt;POST /api/signup&lt;br&gt;POST /api/login&lt;br&gt;GET /api/listings&lt;br&gt;POST /api/listings&lt;br&gt;POST /api/requests&lt;br&gt;GET /api/requests&lt;br&gt;PUT /api/requests/{id}/accept&lt;br&gt;POST /api/messages&lt;/div&gt;" vertex="1">
+                    <mxGeometry height="150" width="190" x="435" y="230" as="geometry"/>
+                </mxCell>
+                <mxCell id="e1" edge="1" parent="1" source="user" style="endArrow=classic;html=1;" target="fe" value="uses browser">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e2" edge="1" parent="1" source="fe" style="endArrow=classic;startArrow=classic;html=1;strokeWidth=2;" target="be" value="HTTP requests&lt;br&gt;(JSON)">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="e3" edge="1" parent="1" source="be" style="endArrow=classic;startArrow=classic;html=1;strokeWidth=2;" target="db" value="SQL">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="tools" parent="1" style="rounded=0;whiteSpace=wrap;html=1;dashed=1;verticalAlign=top;align=left;spacingLeft=8;fillColor=none;" value="Build &amp;amp; Deploy" vertex="1">
+                    <mxGeometry height="160" width="970" x="140" y="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="t1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=bottom;spacingBottom=6;" value="VS Code" vertex="1">
+                    <mxGeometry height="90" width="130" x="180" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="ic_t1" parent="1" style="shape=image;html=1;aspect=fixed;image=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg;" value="" vertex="1">
+                    <mxGeometry height="36" width="36" x="227" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="t2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=bottom;spacingBottom=6;" value="GitHub&lt;br&gt;(feature → develop → main)" vertex="1">
+                    <mxGeometry height="90" width="170" x="410" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="ic_t2" parent="1" style="shape=image;html=1;aspect=fixed;image=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg;" value="" vertex="1">
+                    <mxGeometry height="36" width="36" x="477" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="t3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=bottom;spacingBottom=6;" value="GitHub Actions&lt;br&gt;(run unit tests)" vertex="1">
+                    <mxGeometry height="90" width="150" x="680" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="ic_t3" parent="1" style="shape=image;html=1;aspect=fixed;image=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg;" value="" vertex="1">
+                    <mxGeometry height="36" width="36" x="737" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="t4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;verticalAlign=bottom;spacingBottom=6;" value="Docker&lt;br&gt;(build containers)" vertex="1">
+                    <mxGeometry height="90" width="150" x="930" y="480" as="geometry"/>
+                </mxCell>
+                <mxCell id="ic_t4" parent="1" style="shape=image;html=1;aspect=fixed;image=https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg;" value="" vertex="1">
+                    <mxGeometry height="36" width="36" x="987" y="490" as="geometry"/>
+                </mxCell>
+                <mxCell id="et1" edge="1" parent="1" source="t1" style="endArrow=classic;html=1;" target="t2" value="push">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="et2" edge="1" parent="1" source="t2" style="endArrow=classic;html=1;" target="t3" value="merge">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="et3" edge="1" parent="1" source="t3" style="endArrow=classic;html=1;" target="t4" value="deploy">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
